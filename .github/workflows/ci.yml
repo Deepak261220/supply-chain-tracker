@@ -1,0 +1,24 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile Python files
+        run: python -m compileall -q src notebooks || python -m compileall -q src
+      - name: Check no long dashes in README
+        run: |
+          python - <<'PY'
+          import pathlib, sys
+          text = pathlib.Path("README.md").read_text(encoding="utf-8")
+          bad = [c for c in text if c in "\u2014\u2013"]
+          print("Long dash count:", len(bad))
+          sys.exit(1 if bad else 0)
+          PY
