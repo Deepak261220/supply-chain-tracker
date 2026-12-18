@@ -31,6 +31,12 @@
   th:first-child, td:first-child { text-align: left; }
   th { color: #94a3b8; font-weight: 600; }
   footer { color: #64748b; font-size: 12.5px; margin-top: 24px; line-height: 1.6; }
+/*alignment-fix*/ .lbl{flex:none;text-align:right} .val{flex:none} .track{display:inline-block;width:420px;max-width:55vw;background:#eef2f5;border-radius:4px;flex:none} .track .bar{display:block}
+.bar-row,.row{display:flex;align-items:center}
+.bar-label,.label{flex:none;text-align:right}
+.bar-track,.track,.barwrap{flex:none;width:420px;max-width:55vw}
+.bar-fill,.bar{box-sizing:border-box}
+.bar-value,.value{flex:none}
 </style>
 </head>
 <body>
@@ -50,18 +56,18 @@
 
   <div class="grid">
     <section class="panel"><h2>On-time % by route</h2>
-      <div class="row"><span class="lab">Dallas to Oklahoma City</span><span class="track"><span class="bar good" style="width:59.3%"></span></span><span class="val">59.26%</span></div>
-      <div class="row"><span class="lab">Fort Worth to Austin</span><span class="track"><span class="bar good" style="width:59.3%"></span></span><span class="val">59.26%</span></div>
-      <div class="row"><span class="lab">Houston to San Antonio</span><span class="track"><span class="bar good" style="width:53.9%"></span></span><span class="val">53.85%</span></div>
-      <div class="row"><span class="lab">Dallas to Houston</span><span class="track"><span class="bar good" style="width:51.2%"></span></span><span class="val">51.22%</span></div>
-      <div class="row"><span class="lab">Austin to El Paso</span><span class="track"><span class="bar good" style="width:48.3%"></span></span><span class="val">48.28%</span></div>
+      <div class="row"><span class="lab">Dallas to Oklahoma City</span><span class="track"><span class='track'><span class="bar good" style="width:59.3%"></span></span></span><span class="val">59.26%</span></div>
+      <div class="row"><span class="lab">Fort Worth to Austin</span><span class="track"><span class='track'><span class="bar good" style="width:59.3%"></span></span></span><span class="val">59.26%</span></div>
+      <div class="row"><span class="lab">Houston to San Antonio</span><span class="track"><span class='track'><span class="bar good" style="width:53.9%"></span></span></span><span class="val">53.85%</span></div>
+      <div class="row"><span class="lab">Dallas to Houston</span><span class="track"><span class='track'><span class="bar good" style="width:51.2%"></span></span></span><span class="val">51.22%</span></div>
+      <div class="row"><span class="lab">Austin to El Paso</span><span class="track"><span class='track'><span class="bar good" style="width:48.3%"></span></span></span><span class="val">48.28%</span></div>
     </section>
     <section class="panel"><h2>Avg delay days by route (worst first)</h2>
-      <div class="row"><span class="lab">Austin to El Paso</span><span class="track"><span class="bar warn" style="width:100%"></span></span><span class="val">1.59</span></div>
-      <div class="row"><span class="lab">Dallas to Oklahoma City</span><span class="track"><span class="bar warn" style="width:79.2%"></span></span><span class="val">1.26</span></div>
-      <div class="row"><span class="lab">Dallas to Houston</span><span class="track"><span class="bar warn" style="width:75.5%"></span></span><span class="val">1.20</span></div>
-      <div class="row"><span class="lab">Houston to San Antonio</span><span class="track"><span class="bar warn" style="width:72.3%"></span></span><span class="val">1.15</span></div>
-      <div class="row"><span class="lab">Fort Worth to Austin</span><span class="track"><span class="bar warn" style="width:56.0%"></span></span><span class="val">0.89</span></div>
+      <div class="row"><span class="lab">Austin to El Paso</span><span class="track"><span class='track'><span class="bar warn" style="width:100%"></span></span></span><span class="val">1.59</span></div>
+      <div class="row"><span class="lab">Dallas to Oklahoma City</span><span class="track"><span class='track'><span class="bar warn" style="width:79.2%"></span></span></span><span class="val">1.26</span></div>
+      <div class="row"><span class="lab">Dallas to Houston</span><span class="track"><span class='track'><span class="bar warn" style="width:75.5%"></span></span></span><span class="val">1.20</span></div>
+      <div class="row"><span class="lab">Houston to San Antonio</span><span class="track"><span class='track'><span class="bar warn" style="width:72.3%"></span></span></span><span class="val">1.15</span></div>
+      <div class="row"><span class="lab">Fort Worth to Austin</span><span class="track"><span class='track'><span class="bar warn" style="width:56.0%"></span></span></span><span class="val">0.89</span></div>
     </section>
   </div>
 
@@ -91,17 +97,17 @@
   </section>
 
   <section class="panel"><h2>Monthly trend - on-time % by ship month</h2>
-    <div class="row"><span class="lab">2025-01</span><span class="track"><span class="bar" style="width:60.0%"></span></span><span class="val">60.00%</span></div>
-    <div class="row"><span class="lab">2025-02</span><span class="track"><span class="bar" style="width:53.9%"></span></span><span class="val">53.85%</span></div>
-    <div class="row"><span class="lab">2025-03</span><span class="track"><span class="bar" style="width:69.2%"></span></span><span class="val">69.23%</span></div>
-    <div class="row"><span class="lab">2025-04</span><span class="track"><span class="bar" style="width:55.0%"></span></span><span class="val">55.00%</span></div>
-    <div class="row"><span class="lab">2025-05</span><span class="track"><span class="bar" style="width:47.1%"></span></span><span class="val">47.06%</span></div>
-    <div class="row"><span class="lab">2025-06</span><span class="track"><span class="bar" style="width:42.9%"></span></span><span class="val">42.86%</span></div>
-    <div class="row"><span class="lab">2025-07</span><span class="track"><span class="bar" style="width:25.0%"></span></span><span class="val">25.00%</span></div>
-    <div class="row"><span class="lab">2025-08</span><span class="track"><span class="bar" style="width:50.0%"></span></span><span class="val">50.00%</span></div>
-    <div class="row"><span class="lab">2025-09</span><span class="track"><span class="bar" style="width:70.0%"></span></span><span class="val">70.00%</span></div>
-    <div class="row"><span class="lab">2025-10</span><span class="track"><span class="bar" style="width:73.3%"></span></span><span class="val">73.33%</span></div>
-    <div class="row"><span class="lab">2025-11</span><span class="track"><span class="bar" style="width:50.0%"></span></span><span class="val">50.00%</span></div>
+    <div class="row"><span class="lab">2025-01</span><span class="track"><span class='track'><span class="bar" style="width:60.0%"></span></span></span><span class="val">60.00%</span></div>
+    <div class="row"><span class="lab">2025-02</span><span class="track"><span class='track'><span class="bar" style="width:53.9%"></span></span></span><span class="val">53.85%</span></div>
+    <div class="row"><span class="lab">2025-03</span><span class="track"><span class='track'><span class="bar" style="width:69.2%"></span></span></span><span class="val">69.23%</span></div>
+    <div class="row"><span class="lab">2025-04</span><span class="track"><span class='track'><span class="bar" style="width:55.0%"></span></span></span><span class="val">55.00%</span></div>
+    <div class="row"><span class="lab">2025-05</span><span class="track"><span class='track'><span class="bar" style="width:47.1%"></span></span></span><span class="val">47.06%</span></div>
+    <div class="row"><span class="lab">2025-06</span><span class="track"><span class='track'><span class="bar" style="width:42.9%"></span></span></span><span class="val">42.86%</span></div>
+    <div class="row"><span class="lab">2025-07</span><span class="track"><span class='track'><span class="bar" style="width:25.0%"></span></span></span><span class="val">25.00%</span></div>
+    <div class="row"><span class="lab">2025-08</span><span class="track"><span class='track'><span class="bar" style="width:50.0%"></span></span></span><span class="val">50.00%</span></div>
+    <div class="row"><span class="lab">2025-09</span><span class="track"><span class='track'><span class="bar" style="width:70.0%"></span></span></span><span class="val">70.00%</span></div>
+    <div class="row"><span class="lab">2025-10</span><span class="track"><span class='track'><span class="bar" style="width:73.3%"></span></span></span><span class="val">73.33%</span></div>
+    <div class="row"><span class="lab">2025-11</span><span class="track"><span class='track'><span class="bar" style="width:50.0%"></span></span></span><span class="val">50.00%</span></div>
   </section>
 
   <footer>Built from the local pipeline in src/run_pipeline.py on data/sample/logistics_shipments.csv (synthetic sample data, 150 shipments). Azure design: ADF to ADLS Gen2 Bronze, Databricks PySpark Silver with DQ checks, Gold KPI Delta tables, dashboard on top. Regenerate the numbers with: python3 src/run_pipeline.py</footer>
